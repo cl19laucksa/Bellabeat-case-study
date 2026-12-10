@@ -13,9 +13,10 @@ improving user engagement.
 
 ### Business Task
 
-Analyze smart-device usage patterns to identify trends
-that could inform marketing recommendations for the
-Bellabeat app.
+Analyze Fitbit usage data to identify when and how sampled 
+users are active, sedentary, and asleep, then translate those 
+patterns into three high-level marketing recommendations for
+the Bellabeat app.
 
 ### Tools Used
 
@@ -35,6 +36,14 @@ Source: Kaggle
 
 The dataset includes activity and sleep observations
 from a sample of Fitbit users.
+
+### Data Limitations 
+- Small, non-random sample.
+- Fitbit users are not necessarily representative of Bellabeat customers or women generally.
+- The observations cover a short period.
+- Missingness and device non-wear may look like inactivity.
+- The dataset does not include demographics, goals, marketing exposure, or purchase behavior.
+- Correlations do not demonstrate causation.
 
 ### Data Analysis Process
 
