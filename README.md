@@ -1,2 +1,2 @@
-# Bellabeat-case-study
-Capstone to the Google Coursera Data Analytics Certification 
+# bellabeat-case-study
+Google Coursera Data Analytics Capstone: Analyzing Fitbit activity and sleep data using R
