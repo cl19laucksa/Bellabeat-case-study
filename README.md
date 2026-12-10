@@ -69,6 +69,10 @@ The analysis includes:
 3. Average Steps by Weekday
 4. Average Activity Intensity Heatmap
 
+### Average Activity Intensity by Weekday and Time of Day
+
+visualizations/activity_intensity_heatmap.png
+
 ### Key Findings
 
 Findings will be added after reviewing the
