@@ -64,12 +64,19 @@ Google Data Analytics framework:
 
 The analysis includes:
 
-1. Daily Steps vs. Calories Burned
-2. Average Steps by Hour
-3. Average Steps by Weekday
-4. Average Activity Intensity Heatmap
+### 1. Daily Steps vs. Calories Burned
 
-### Average Activity Intensity by Weekday and Time of Day
+![Steps vs Calories](visualizations/steps_vs_calories.png)
+
+### 2. Average Steps by Hour
+
+![Average Steps by Hour](visualizations/average_steps_by_hour.png)
+
+### 3. Average Steps by Weekday
+
+![Average Steps by Weekday](visualizations/average_steps_by_weekday.png)
+
+### 4. Average Activity Intensity by Weekday and Time of Day
 
 ![Activity Intensity Heatmap](visualizations/activity_intensity_heatmap.png)
 
