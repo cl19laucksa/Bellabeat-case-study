@@ -85,17 +85,13 @@ Google Data Analytics framework:
 
 <img src="visualizations/activity_intensity_heatmap.png" alt="Activity Intensity Heatmap" width="550" height="450">
 
-### Key Findings
-
-The Fitbit fitness tracker data was analyzed to identify
-patterns in daily physical activity, sedentary behavior,
-calorie expenditure, sleep duration, and activity intensity.
+## Key Findings
 
 The analysis included 35 unique participants and 457
 participant-days of activity data collected between
 March 12 and April 12, 2016.
 
-#### 1. Daily Physical Activity
+### 1. Daily Physical Activity
 
 Participants averaged 6,547 steps per recorded day,
 with a median of 5,986 steps.
@@ -110,13 +106,13 @@ of very active movement per day.
 These findings suggest that the sampled users exhibited
 varying levels of daily physical activity.
 
-**Business Implication:**
+**_Business Implication:_**
 Bellabeat could explore personalized activity goals
 and movement challenges that accommodate different
 activity levels rather than relying on a single
 step-count target.
 
-#### 2. Sedentary Behavior
+### 2. Sedentary Behavior
 
 Participants averaged approximately 995 sedentary
 minutes per recorded day, equivalent to 16.6 hours.
@@ -125,16 +121,16 @@ The Pearson correlation between sedentary minutes
 and daily steps was -0.285, indicating a weak negative
 linear association.
 
-This suggests that participant-days with more
+This suggests that participant days with more
 sedentary minutes tended to have somewhat fewer steps,
 although the relationship was not particularly strong.
 
-**Business Implication:**
+**_Business Implication:_**
 Bellabeat could test movement reminders and short
 activity challenges designed to encourage users
 to incorporate movement throughout the day.
 
-#### 3. Physical Activity and Calories Burned
+### 3. Physical Activity and Calories Burned
 
 The analysis identified positive correlations between
 physical activity and estimated calorie expenditure.
@@ -145,7 +141,7 @@ physical activity and estimated calorie expenditure.
 Both relationships indicate moderate positive
 linear associations.
 
-Participant-days with more recorded steps or active
+Participant days with more recorded steps or active
 minutes generally had higher estimated calorie
 expenditure.
 
@@ -153,19 +149,12 @@ These results support the value of monitoring
 multiple activity measures rather than focusing
 exclusively on daily step counts.
 
-**Business Implication:**
+**_Business Implication:_**
 Bellabeat could develop educational content and
 activity-tracking features that emphasize overall
 movement, active minutes, and daily activity trends.
 
-These relationships are observational and do not
-establish causation.
-
-#### 4. Sleep and Daily Activity
-
-The sleep analysis included 20 unique participants
-and 172 participant-days with matching sleep and
-activity records.
+### 4. Sleep and Daily Activity
 
 Average recorded sleep duration was approximately
 435 minutes, equivalent to 7.25 hours.
@@ -181,18 +170,15 @@ of a linear relationship in the matched observations.
 
 The relationship between sleep duration and sedentary
 time was moderately negative, suggesting that
-participant-days with longer recorded sleep duration
+participant days with longer recorded sleep duration
 tended to have fewer sedentary minutes.
 
-**Business Implication:**
+**_Business Implication:_**
 Bellabeat could explore integrated activity and
 sleep-tracking experiences that help users understand
 their individual wellness patterns.
 
-However, the results do not establish that changing
-sleep duration causes changes in physical activity.
-
-#### 5. Activity Patterns by Weekday and Time of Day
+### 5. Activity Patterns by Weekday and Time of Day
 
 The activity intensity heatmap examined average
 hourly intensity across weekdays and four time
@@ -213,21 +199,10 @@ The three lowest average intensity periods were:
 These findings indicate that activity intensity
 varied across weekdays and time periods.
 
-Evening activity on Tuesday and Wednesday, along
-with Sunday afternoon activity, showed the highest
-average intensity among the analyzed combinations.
-
-Nighttime periods showed the lowest average intensity,
-which is consistent with typical overnight inactivity.
-
-**Business Implication:**
+**_Business Implication:_**
 Bellabeat could test personalized activity reminders
 and wellness content based on observed activity
 patterns, particularly during waking hours.
-
-Reminder timing should be tested carefully rather
-than assuming that low nighttime activity represents
-an opportunity for increased engagement.
 
 
 ### Recommendations
@@ -235,8 +210,10 @@ an opportunity for increased engagement.
 1. Bellabeat should explore personalized activity goals and challenges within its mobile application.
    Rather than encouraging every user to achieve the same daily step target, the app could recommend achievable
    goals based on each user's historical activity patterns.
+   
 2. Bellabeat should test personalized movement reminders during waking hours when users typically demonstrate lower activity levels.
    Rather than sending notifications at fixed times, the app could use individual activity patterns to identify appropriate opportunities for movement.
+   
 3. Bellabeat should explore an integrated wellness experience that helps users monitor both sleep and daily physical activity. Marketing campaigns
    could emphasize Bellabeat's ability to support a broader understanding of personal wellness rather than focusing exclusively on individual fitness metrics.
 
